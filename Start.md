@@ -7,3 +7,5 @@ env
 - uv init/add/sync
 - uv pip install -e . 
 
+run
+- uv run main.py
