@@ -4,6 +4,7 @@ sim
 - python api use refer to: https://mujoco.readthedocs.io/en/stable/python.html
 
 env
+- clone the project
 - pip install uv
 - uv sync
 
